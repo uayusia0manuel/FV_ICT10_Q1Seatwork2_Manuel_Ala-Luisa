@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+   
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <title>Kitty Coffee</title>
+
+    <style>
+        body{
+            background-color: bisque;
+        }
+        #top{
+            background-color: lightpink;
+        }
+        h1{
+            font-family: fantasy;
+        }
+        #popular, #d{
+            background-color: #e385a9;
+        }
+        #mp, #hours{
+            background-color: #f0d183;
+        }
+        #popular, #d{
+        width: 300px;
+        margin: 10px auto;
+        }
+        table{
+            width: 100%;
+        }
+    </style>
+
+</head>
+    <!-- header w info -->
+  <body class="container mt-4">
+    <div id="top"class="text-center text-black p-3 rounded">
+        
+        <h1 id="cafeName"></h1>
+        <p id="ownerName"></p>
+        <p id="yearFounded"></p>
+        </div>
+
+    <!-- menu table -->
+    <div class="card mt-4">
+        <div id="mp"class="card-header text-center text-white">MENU</div>
+            <div class="card-body">
+                <div id="popular" class="text-black text-center rounded"></div>
+                <br>
+                <div id="menu" class="bg-light text-black rounded">
+                    <table>
+                        <tr>
+                        <th>
+                            Product
+                        </th>
+                        <th>
+                            Price
+                        </th>
+                        </tr>
+                        <tr>
+                            <td>Americano</td>
+                            <td>₱130</td>
+                        </tr>
+                        <tr>
+                            <td>Mocha Frappucino</td>
+                            <td>₱135</td>
+                        </tr>
+                        <tr>
+                            <td>Caramel Latte</td>
+                            <td>₱135</td>
+                        </tr>
+                        <tr>
+                            <td>Cold Brew</td>
+                            <td>₱130</td>
+                        </tr>
+                        <tr>
+                            <td>Matcha Latte</td>
+                            <td>₱140</td>
+                        </tr>
+                    </table>
+                </div>
+        </div>
+    <br>
+    </div>
+
+    <!-- opening hours -->
+    <div class="container mt-4">
+    <div id="hours"class="text-center text-white"></div>
+    </div>
+
+    <!-- delivery options -->
+    <div id="d" class="text-center mt-4 rounded">
+        <p>Dine-in & Delivery Available:</p>
+        <p id="deliver"></p>
+    </div>
+    
+    <script type="py" src="main.py"></script>
+    
+    
+</body>
+</html>
